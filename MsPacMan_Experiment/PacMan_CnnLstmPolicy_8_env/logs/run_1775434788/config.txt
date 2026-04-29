@@ -1,0 +1,9 @@
+NUM_ENVS=8
+TOTAL_TIMESTEPS=2000000
+BATCH_SIZE=512
+N_STEPS=256
+ROLLOUT_SIZE=2048
+LR=0.00025->1e-05
+algorithm=RecurrentPPO
+policy=CnnLstmPolicy
+resumed_from=logs\run_1775391178\checkpoint\final_model.zip
